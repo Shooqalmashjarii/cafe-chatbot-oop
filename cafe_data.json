@@ -1,0 +1,63 @@
+{
+  "menu": {
+    "Caramel Latte": {
+      "ingredients": ["Espresso", "Steamed Milk", "Caramel Syrup"],
+      "calories": 250,
+      "price": 18
+    },
+    "Matcha Latte": {
+      "ingredients": ["Matcha", "Steamed Milk", "Vanilla Syrup"],
+      "calories": 200,
+      "price": 20
+    },
+    "Espresso": {
+      "ingredients": ["Espresso"],
+      "calories": 5,
+      "price": 12
+    },
+    "Iced Americano": {
+      "ingredients": ["Espresso", "Cold Water", "Ice"],
+      "calories": 10,
+      "price": 14
+    },
+    "Vanilla Cold Brew": {
+      "ingredients": ["Cold Brew", "Vanilla Syrup", "Milk"],
+      "calories": 120,
+      "price": 19
+    },
+    "Chai Latte": {
+      "ingredients": ["Black Tea", "Spices", "Steamed Milk"],
+      "calories": 180,
+      "price": 17
+    },
+    "Mocha": {
+      "ingredients": ["Espresso", "Chocolate Syrup", "Steamed Milk"],
+      "calories": 290,
+      "price": 19
+    },
+    "Flat White": {
+      "ingredients": ["Espresso", "Steamed Milk"],
+      "calories": 170,
+      "price": 16
+    },
+    "Iced Latte": {
+      "ingredients": ["Espresso", "Cold Milk", "Ice"],
+      "calories": 130,
+      "price": 17
+    },
+    "Hot Chocolate": {
+      "ingredients": ["Cocoa Powder", "Steamed Milk", "Sugar"],
+      "calories": 310,
+      "price": 18
+    }
+  },
+  "opening_hours": {
+    "Monday": "8:00 AM - 8:00 PM",
+    "Tuesday": "8:00 AM - 8:00 PM",
+    "Wednesday": "8:00 AM - 8:00 PM",
+    "Thursday": "8:00 AM - 10:00 PM",
+    "Friday": "8:00 AM - 10:00 PM",
+    "Saturday": "9:00 AM - 10:00 PM",
+    "Sunday": "9:00 AM - 6:00 PM"
+  }
+}
